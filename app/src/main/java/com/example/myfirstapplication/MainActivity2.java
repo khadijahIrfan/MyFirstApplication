@@ -26,7 +26,7 @@ public class MainActivity2 extends AppCompatActivity implements View.OnClickList
     public void onClick(View v) {
         if (v == findViewById(R.id.btn3))
         {
-            Toast.makeText(getApplicationContext(), "Percentage Clicked", Toast.LENGTH_SHORT).show();
+            Toast.makeText(getApplicationContext(), "Percentage Clickled", Toast.LENGTH_SHORT).show();
             i = new Intent(getApplicationContext(), Sum_Sub.class);
             startActivity(i);
         }
